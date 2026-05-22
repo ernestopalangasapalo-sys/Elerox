@@ -1,0 +1,6 @@
+{
+  "name": "Elorox Web",
+  "description": "Plataforma de robô de trading automatizado e sinais em tempo real. Vincule sua conta na corretora e comece a operar 100% grátis, sem planos de assinatura.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
